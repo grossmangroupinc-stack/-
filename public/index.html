@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roza DV Int. — цветочный бутик</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar container">
+        <div class="logo">ROZA<span>DV</span></div>
+        <ul>
+          <li><a href="#about">О салоне</a></li>
+          <li><a href="#bouquets">Розы</a></li>
+          <li><a href="#promo">Акции</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        <button class="btn-outline">Наши адреса</button>
+      </nav>
+      <div class="hero-content container" id="about">
+        <h1>Лучшие розы и композиции в <span>ROZA DV INT.</span></h1>
+        <div class="hero-flower"></div>
+        <a href="#form" class="btn-primary">Хотите заказать букет?</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section soft" id="advantages">
+        <div class="container two-col">
+          <div>
+            <h2>Преимущества</h2>
+            <ul class="advantages">
+              <li><strong>Профессиональные флористы</strong><span>Наши мастера создают авторские букеты каждый день.</span></li>
+              <li><strong>Только свежие цветы</strong><span>Поставки каждый день, поэтому композиции долго радуют.</span></li>
+              <li><strong>Эвкалиптовая роза</strong><span>Хит сезона и узнаваемый стиль нашего салона.</span></li>
+              <li><strong>Цена</strong><span>Розы от 35 рублей и бесплатная консультация.</span></li>
+            </ul>
+          </div>
+          <div class="rose-illustration"></div>
+        </div>
+      </section>
+
+      <section class="section" id="bouquets">
+        <div class="container">
+          <h2>Авторские букеты</h2>
+          <div class="cards">
+            <article class="card"><div class="img"></div><h3>Букет №171</h3><p>от 6900 ₽</p></article>
+            <article class="card"><div class="img alt1"></div><h3>Букет №170</h3><p>от 3900 ₽</p></article>
+            <article class="card"><div class="img alt2"></div><h3>Букет №169</h3><p>от 7900 ₽</p></article>
+            <article class="card"><div class="img alt3"></div><h3>Букет №168</h3><p>от 4500 ₽</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section form-strip" id="form">
+        <div class="container">
+          <h2>Хотите собственную композицию?</h2>
+          <form id="request-form">
+            <input type="text" name="name" placeholder="Имя" required />
+            <input type="tel" name="phone" placeholder="Телефон" required />
+            <input type="text" name="idea" placeholder="Идея" />
+            <button type="submit" class="btn-primary">Отправить</button>
+          </form>
+          <p id="status"></p>
+        </div>
+      </section>
+
+      <section class="section soft" id="promo">
+        <div class="container promo">
+          <div class="promo-image"></div>
+          <div>
+            <h2>Акции</h2>
+            <h3>Каждому покупателю купюр к 4М 2026 в подарок</h3>
+            <p>Дарим открытку и скидку 10% на следующий заказ при покупке букета от 5000 ₽.</p>
+            <button class="btn-primary">Подробнее</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contacts">
+        <div class="container contacts">
+          <h2>Магазины</h2>
+          <div class="map"></div>
+          <ul>
+            <li><strong>Комсомольская, 13</strong> — с 9:00 до 21:00</li>
+            <li><strong>Русская, 12</strong> — с 9:00 до 21:00</li>
+            <li><strong>Луговая, 49</strong> — с 9:00 до 21:00</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">© 2026 ROZA DV INT.</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
